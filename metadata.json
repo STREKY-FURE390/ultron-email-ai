@@ -1,0 +1,6 @@
+{
+  "name": "OpenUltron",
+  "description": "Personal AI assistant with a cinematic HUD, multi-provider AI integrations, OAuth-connected Gmail, Google Calendar, and Microsoft 365 Outlook workflows, and approval-gated actions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
